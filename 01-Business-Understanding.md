@@ -37,7 +37,7 @@ To begin, we define the key stages in our supply chain process:
 
 As shown, products are sourced from manufacturers, who send them to a centralized warehouse designated for each supplier. This warehouse serves as the main distribution point. When an order is placed, items are packaged and picked up by a carrier, who completes the final step of delivering the package to the customer’s doorstep.
 
-This defined process allows us to better analyze each stage for potential delays or inefficiencies and create actionable insights for optimizing supplier performance. Click here to skip to [Supply Chain Performance Analysis](https://github.com/robbiechia/Campus-Security/wiki/06-Analytical-Findings#inventory-analysis)
+This defined process allows us to better analyze each stage for potential delays or inefficiencies and create actionable insights for optimizing supplier performance. Click here to skip to [Supply Chain Performance Analysis](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/06-Analytical-Findings#inventory-analysis)
 
 ---- 
 
