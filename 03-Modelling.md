@@ -93,7 +93,7 @@ We ultimately decided to compare between Logistic Regression and the Naive Bayes
 
 Although it would definitely be better to train and test more models to determine the best one given the dataset, we also wanted to maintain the simplicity of our model as it means that our models can be easily reproducible for other resource-constrained companies and uses, where an emphasis on accurate and fast predictions are crucial.
 
-Details of the Model Results and Interpretation can be found in [Model Results and Evaluation](https://github.com/robbiechia/Campus-Security/wiki/04-Model-Evaluation#sentiment-analysis-predictor-model-results-and-evaluation).
+Details of the Model Results and Interpretation can be found in [Model Results and Evaluation](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/04-Model-Evaluation#sentiment-analysis-predictor-model-results-and-evaluation).
 
 # Demand Forecasting Model
 _This section helps to answer Subgroup B's q1a and q1b_
@@ -163,7 +163,7 @@ We experimented with three models to determine which best fits the data and opti
 - **Random Forest Regressor**: This model was chosen for its flexibility and robustness in handling nonlinear data relationships and potential interactions between features.
 - **Gradient Boosting Regressor**: We chose gradient boosting as it builds sequentially on errors from previous trees, making it well-suited to capture complex patterns and trends in time series data.
 
-Our goal was to select the best-performing model for each type. Details of the Model Results and Intepretation can be found in [Model Results and Evaluation](https://github.com/robbiechia/Campus-Security/wiki/04-Model-Evaluation#demand-forecasting-model-results-and-evaluation).
+Our goal was to select the best-performing model for each type. Details of the Model Results and Intepretation can be found in [Model Results and Evaluation](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/04-Model-Evaluation#demand-forecasting-model-results-and-evaluation).
 
 
 # Dynamic Pricing Model
