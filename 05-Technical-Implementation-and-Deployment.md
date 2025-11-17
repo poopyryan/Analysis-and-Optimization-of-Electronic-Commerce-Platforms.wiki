@@ -55,7 +55,7 @@ The `docker-compose.yml` file orchestrates the deployment and interaction of mul
 Using `docker-compose.yml` in tandem with this multi-stage `Dockerfile` allows us to manage and run each module independently or together, simplifying development, testing, and deployment. This setup provides a modular approach, where updates to one module can be made without affecting others, and shared resources are managed centrally.
 
 ### 7. Content Files
-* **Notebooks**: Used for analysis with visualizations and insights. Key insights can be found [here](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platformsy/wiki/06-Analytical-Findings).
+* **Notebooks**: Used for analysis with visualizations and insights. Key insights can be found [here](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/06-Analytical-Findings).
 * **Python Scripts**: Modularized code for reusability and Dockerization.
 * **Shell Scripts**: Each module and submodule includes a shell script:
   * **Automation**: Automates setup, dependency installation, and execution.
