@@ -12,7 +12,7 @@
 
 * **Limited Resources (e.g. Machine Learning Models)**
    * Challenge: Due to the tight timeline and only having our own personal computers, we struggled to explore more and compare different machine learning models. This resulted in our models not being where we would like it to be performance wise.
-   * Solution: We found a balance between expending computational power and timing by trying out different models and also researching on the most viable ones that were suited for our needs, also highlighting our shortcomings in our [model evaluation page](https://github.com/robbiechia/Campus-Security/wiki/04-Model-Evaluation).
+   * Solution: We found a balance between expending computational power and timing by trying out different models and also researching on the most viable ones that were suited for our needs, also highlighting our shortcomings in our [model evaluation page](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/04-Model-Evaluation).
 
 
 # Insights Gained During the Project
