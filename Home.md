@@ -33,7 +33,7 @@ In today’s competitive e-commerce landscape, understanding customer behaviour 
 
 ## Quick Links to Key Sections
 - [Introduction](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki#introduction)
-- [Data Dictionary](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platformsblob/b6cf66696500e66e7d1b8510f933bc535cbad811/data_dictionary.md)
+- [Data Dictionary](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/blob/main/data_dictionary.md)
 - [Analysis](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/06-Analytical-Findings)
 - [Key Recommendations](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/07-Recommendations)
 - [Reports and Final Product](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/11-Additional-Content-Reports)
