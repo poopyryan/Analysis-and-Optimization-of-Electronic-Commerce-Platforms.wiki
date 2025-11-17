@@ -1,17 +1,17 @@
 # Prioritized List of Recommendations
 ## Supply Chain Optimization
-* [Demand Forecasting](https://github.com/robbiechia/Campus-Security/wiki/03-Modelling#demand-forecasting-model)
-* [Inventory Optimization Algorithm](https://github.com/robbiechia/Campus-Security/wiki/07-Recommendations#inventory-control-model)
-* [Delivery Priority System and Route Optimization](https://github.com/robbiechia/Campus-Security/wiki/07-Recommendations#delivery-priority-system-and-route-optimization)
+* [Demand Forecasting](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/03-Modelling#demand-forecasting-model)
+* [Inventory Optimization Algorithm](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/07-Recommendations#inventory-control-model)
+* [Delivery Priority System and Route Optimization](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/07-Recommendations#delivery-priority-system-and-route-optimization)
 
 ## Customer Behaviour Recommendations
 * [Dayparting for Price-Sensitive Customers](#dayparting-for-price-sensitive-customers)
 * [Tiered Loyalty Program](#tiered-loyalty-program)
 ## Marketing Recommmendations
-* [Optimizing Social Media Ad Placements](https://github.com/robbiechia/Campus-Security/wiki/07-Recommendations#optimizing-social-media-ad-placements)
-* [Combining Seasonal Sale and Referral Program Campaign Types](https://github.com/robbiechia/Campus-Security/wiki/07-Recommendations#combining-seasonal-sale-and-referral-program-campaign-types)
+* [Optimizing Social Media Ad Placements](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/07-Recommendations#optimizing-social-media-ad-placements)
+* [Combining Seasonal Sale and Referral Program Campaign Types](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/07-Recommendations#combining-seasonal-sale-and-referral-program-campaign-types)
 ## Customer Understanding
-* [Developing Real Time Feedback to Understand Customers’ Preferences](https://github.com/robbiechia/Campus-Security/wiki/07-Recommendations#developing-real-time-feedback-to-understand-customers-preferences)
+* [Developing Real Time Feedback to Understand Customers’ Preferences](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/07-Recommendations#developing-real-time-feedback-to-understand-customers-preferences)
 
 
 ----
@@ -110,7 +110,7 @@ Compare actual performance against baseline (pre-peak) data to determine the ROI
 ## Developing Real Time Feedback to Understand Customers’ Preferences
 To better understand customer’s purchasing behavior, and hence effectively target solutions to increase the company’s sales, we can develop a Real-Time Feedback System to Understand Customer Preferences.
 
-We recommend implementing a **[real-time sentiment analysis predictor](https://github.com/robbiechia/Campus-Security/wiki/03-Modelling#sentiment-analysis-predictor-model)** based on customer reviews to enhance customer-centric decision-making. This system would process feedback instantly, providing actionable insights into consumer preferences and allowing the business to better discern between positive and negative sentiments toward different products or seasonal events, promotions etc. thus, allowing TaoBao to address evolving trends and concerns more effectively.
+We recommend implementing a **[real-time sentiment analysis predictor](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/03-Modelling#sentiment-analysis-predictor-model)** based on customer reviews to enhance customer-centric decision-making. This system would process feedback instantly, providing actionable insights into consumer preferences and allowing the business to better discern between positive and negative sentiments toward different products or seasonal events, promotions etc. thus, allowing TaoBao to address evolving trends and concerns more effectively.
 
 An example of how "positive" and "negative" reviews would be classified would be as such
 ```
@@ -213,7 +213,7 @@ The route map provides a visual representation of the optimized paths, aiding in
 ## Other Business Recommendations
 * We note that this optimization algorithm may not tackle all sources of the delivery timeliness problem. Thus, we have a curated list of business recommendations for Bao Tao e-commerce to consider implementing.
 
-* [Key Recommendations](https://github.com/robbiechia/Campus-Security/wiki/06-Analytical-Findings#key-recommendations-1)
+* [Key Recommendations](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/06-Analytical-Findings#key-recommendations-1)
 
 # Expected Impact of Recommendations
 
