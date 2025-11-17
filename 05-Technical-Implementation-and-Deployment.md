@@ -229,7 +229,7 @@ This folder contains all **HTML reports** generated from various analysis and in
 - **`marketing_analysis_report.html`**: [Analysis](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/06-Analytical-Findings#marketing-analysis) of marketing data and strategies.
 - **`pricing_for_product_categories_report.html`**: Detailed report on pricing for [product categories](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/03-Modelling#product-category-decision-tree-model-1).
 - **`pricing_for_single_product_report.html`**: Report on pricing for a [single product](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/03-Modelling#single-product-decision-tree-model-1).
-- **`sentiment_analysis_model_report.html`**: Report on [sentiment analysis](https://github.com/poopyryran/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/03-Modelling#sentiment-analysis-predictor-model) model performance.
+- **`sentiment_analysis_model_report.html`**: Report on [sentiment analysis](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/03-Modelling#sentiment-analysis-predictor-model) model performance.
 
 ---
 
