@@ -55,7 +55,7 @@ The `docker-compose.yml` file orchestrates the deployment and interaction of mul
 Using `docker-compose.yml` in tandem with this multi-stage `Dockerfile` allows us to manage and run each module independently or together, simplifying development, testing, and deployment. This setup provides a modular approach, where updates to one module can be made without affecting others, and shared resources are managed centrally.
 
 ### 7. Content Files
-* **Notebooks**: Used for analysis with visualizations and insights. Key insights can be found [here](https://github.com/robbiechia/Campus-Security/wiki/06-Analytical-Findings).
+* **Notebooks**: Used for analysis with visualizations and insights. Key insights can be found [here](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platformsy/wiki/06-Analytical-Findings).
 * **Python Scripts**: Modularized code for reusability and Dockerization.
 * **Shell Scripts**: Each module and submodule includes a shell script:
   * **Automation**: Automates setup, dependency installation, and execution.
@@ -79,7 +79,7 @@ Using `docker-compose.yml` in tandem with this multi-stage `Dockerfile` allows u
 
 2. **Output folder**  
    - After successfully running all scripts within the repo, outputs are stored in the output folder on your local machine.
-   - [Click here to see output folder structure](https://github.com/robbiechia/Campus-Security/wiki/05-Technical-Implementation-and-Deployment#end-points---output-folder)
+   - [Click here to see output folder structure](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/05-Technical-Implementation-and-Deployment#end-points---output-folder)
 
 ----
 
@@ -164,12 +164,12 @@ $OUTPUT_DIR/
 ```
 
 ## 1. **`dashboard_data/`**
-This folder contains CSV files that are automatically updated when the relevant modules are run. These files are used as inputs to the [dashboard](https://github.com/robbiechia/Campus-Security/wiki/11-Additional-Content-Reports#real-time-dashboard) for displaying key metrics and insights.
+This folder contains CSV files that are automatically updated when the relevant modules are run. These files are used as inputs to the [dashboard](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/11-Additional-Content-Reports#real-time-dashboard) for displaying key metrics and insights.
 
 ---
 
 ## 2. **`inventory_management_module/`**
-This folder contains all outputs related to [**inventory optimization** and **demand forecasting**](https://github.com/robbiechia/Campus-Security/wiki/03-Modelling#demand-forecasting-model).
+This folder contains all outputs related to [**inventory optimization** and **demand forecasting**](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/03-Modelling#demand-forecasting-model).
 
 ### `YYYY/`
 This subfolder is named after the year for which the forecast was made and contains the following files:
@@ -191,7 +191,7 @@ Contains HTML reports related to inventory management:
 
 
 ## 3. **`order_fulfillment_process_module/`**
-This folder contains all outputs related to **[delivery route optimization](https://github.com/robbiechia/Campus-Security/wiki/07-Recommendations#delivery-priority-system-and-route-optimization)**.
+This folder contains all outputs related to **[delivery route optimization](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/07-Recommendations#delivery-priority-system-and-route-optimization)**.
 
 ### `delivery_route/`
 This subfolder contains delivery route plans, with a folder created for each delivery date:
@@ -210,7 +210,7 @@ Contains HTML reports related to order fulfillment:
 ---
 
 ## 4. **`pricing_strategy_module/`**
-This folder contains the outputs from the **[pricing strategy analysis](https://github.com/robbiechia/Campus-Security/wiki/03-Modelling#dynamic-pricing-model)**.
+This folder contains the outputs from the **[pricing strategy analysis](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/03-Modelling#dynamic-pricing-model)**.
 
 ### `pricing_results/`
 Contains files related to pricing strategy results:
@@ -222,14 +222,14 @@ Contains files related to pricing strategy results:
 ## 5. **`reports/`**
 This folder contains all **HTML reports** generated from various analysis and insights. The reports provide detailed findings for different business areas.
 
-- **`PED_analysis_report.html`**: Price Elasticity of Demand (PED) [analysis](https://github.com/robbiechia/Campus-Security/wiki/06-Analytical-Findings#price-elasticity-analysis).
-- **`customer_behaviour_analysis_report.html`**: Report on customer behavior [analysis](https://github.com/robbiechia/Campus-Security/wiki/06-Analytical-Findings#customer-behaviour-analysis).
-- **`customer_churn_analysis_report.html`**: Analysis of [customer churn](https://github.com/robbiechia/Campus-Security/wiki/06-Analytical-Findings#customer-churn-analysis).
-- **`customer_review_exploratory_data_analysis_report.html`**: Exploratory data analysis of [customer reviews](https://github.com/robbiechia/Campus-Security/wiki/02-Data-Preparation#reviews-table).
-- **`marketing_analysis_report.html`**: [Analysis](https://github.com/robbiechia/Campus-Security/wiki/06-Analytical-Findings#marketing-analysis) of marketing data and strategies.
-- **`pricing_for_product_categories_report.html`**: Detailed report on pricing for [product categories](https://github.com/robbiechia/Campus-Security/wiki/03-Modelling#product-category-decision-tree-model-1).
-- **`pricing_for_single_product_report.html`**: Report on pricing for a [single product](https://github.com/robbiechia/Campus-Security/wiki/03-Modelling#single-product-decision-tree-model-1).
-- **`sentiment_analysis_model_report.html`**: Report on [sentiment analysis](https://github.com/robbiechia/Campus-Security/wiki/03-Modelling#sentiment-analysis-predictor-model) model performance.
+- **`PED_analysis_report.html`**: Price Elasticity of Demand (PED) [analysis](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/06-Analytical-Findings#price-elasticity-analysis).
+- **`customer_behaviour_analysis_report.html`**: Report on customer behavior [analysis](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/06-Analytical-Findings#customer-behaviour-analysis).
+- **`customer_churn_analysis_report.html`**: Analysis of [customer churn](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/06-Analytical-Findings#customer-churn-analysis).
+- **`customer_review_exploratory_data_analysis_report.html`**: Exploratory data analysis of [customer reviews](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/02-Data-Preparation#reviews-table).
+- **`marketing_analysis_report.html`**: [Analysis](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/06-Analytical-Findings#marketing-analysis) of marketing data and strategies.
+- **`pricing_for_product_categories_report.html`**: Detailed report on pricing for [product categories](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/03-Modelling#product-category-decision-tree-model-1).
+- **`pricing_for_single_product_report.html`**: Report on pricing for a [single product](https://github.com/poopyryan/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/03-Modelling#single-product-decision-tree-model-1).
+- **`sentiment_analysis_model_report.html`**: Report on [sentiment analysis](https://github.com/poopyryran/Analysis-and-Optimization-of-Electronic-Commerce-Platforms/wiki/03-Modelling#sentiment-analysis-predictor-model) model performance.
 
 ---
 
